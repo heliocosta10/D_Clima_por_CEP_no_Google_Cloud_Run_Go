@@ -1,0 +1,9 @@
+﻿.gcloudignore
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+*.log
+coverage.out
+/server

@@ -1,0 +1,12 @@
+services:
+  clima-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: clima-por-cep
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+      WEATHER_API_KEY: "${WEATHER_API_KEY}"
+    restart: unless-stopped
